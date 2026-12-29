@@ -1,6 +1,6 @@
 # Agustín Billar
 
-Frontend con React, Next.js y Firebase. Apps y sitios web, con recorrido hacia Fullstack.
+Frontend con React, Next.js y Firebase. Experiencia laboral en backend con Node.js, Express y Sequelize (MySQL). Apps y sitios web, con recorrido hacia Fullstack.
 
 Trabajo con harness e IA (OpenCode, subagentes, HANDOFF → PROPUESTA → EVIDENCIA, verificación) en proyectos propios.
 

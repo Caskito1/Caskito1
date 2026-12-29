@@ -22,6 +22,7 @@ Sitio bilingüe (ES/EN) para NARTS Foundation (cliente externo, freelance), con 
 
 - Frontend: React, Next.js, Tailwind CSS, Framer Motion
 - Backend: Firebase (Auth, Firestore, Storage), API Routes, Resend
+- Backend (experiencia laboral): Node.js, Express, Sequelize, MySQL
 - Herramientas: Git, GitHub, Vercel, Firebase Emulator Suite, reCAPTCHA
 
 ## Contacto
